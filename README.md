@@ -1,36 +1,55 @@
-# Page for Mac downloads
+<div align="center">
 
-This page holds the official installers for **Page for Mac**, the private PDF reader and editor by [locel](https://locel.in).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="pictures/page-dark.svg">
+  <img src="pictures/page.svg" width="96" alt="">
+</picture>
 
-**Get Page from [locel.in/downloads](https://locel.in/downloads/#page).** Read more about it on [locel.in/page](https://locel.in/page/).
+# Page for Mac
 
-| File | For |
+**Every page. Yours.**<br>
+A private app to read, comment, sign, edit and redact PDFs. It opens books too.
+
+<a href="https://github.com/locelapps/page-mac-release/releases/latest/download/locel-page_apple-silicon.dmg"><img src="pictures/download-apple-silicon.svg" width="300" alt="Download Page for Macs with an M chip (beta)"></a>
+<a href="https://github.com/locelapps/page-mac-release/releases/latest/download/locel-page_intel.dmg"><img src="pictures/download-intel.svg" width="300" alt="Download Page for Macs with an Intel processor"></a>
+
+These buttons always give you the newest version. They need macOS 14 or newer.<br>
+Free for 30 days, with no account. [See what's new](CHANGELOG.md) · [About Page](https://locel.in/page/) · [Get help](https://locel.in/support/)
+
+<img src="pictures/page-reading.png" width="820" alt="Page with a report open, page pictures on the left and the tools below">
+
+</div>
+
+## Which one is mine?
+Open the Apple menu and choose **About This Mac**.
+
+| It says | Download |
 |---|---|
-| `locel-page_apple-silicon.dmg` | Macs with an M chip. **In beta testing** |
-| `locel-page_intel.dmg` | Macs with an Intel processor |
+| **Chip:** Apple M1 or newer | Apple silicon. **In beta testing**, so please tell us what you find at support@locel.in |
+| **Processor:** Intel | Intel |
 
-Both need macOS 14 or newer. Not sure which Mac you have? Open the Apple menu and choose About This Mac.
-
-The Apple silicon version is a beta: it has had less testing. Please tell us what you find at support@locel.in.
-
-**On Windows?** The Windows installer is in [page-releases](https://github.com/locelapps/page-releases).
-
-## Opening Page the first time
-Page isn't registered with Apple yet, so macOS asks you to confirm once. Check the file first (below).
-
-1. Open the file and drag **Page** onto **Applications**.
-2. Open Page from Applications. When macOS says it was not opened, choose **Done**.
+## Install
+1. Open the file you downloaded and drag **Page** onto **Applications**.
+2. Open Page from Applications. The first time, macOS says it was not opened. Choose **Done**.
 3. Open **System Settings > Privacy & Security**, scroll down to Security, and choose **Open Anyway** next to Page.
 
-## Check a download
-In Terminal, in the folder you saved it to, run the line for your file and compare the result with the checksum in the release.
+You do this once, because Page isn't registered with Apple yet.
+
+<details>
+<summary><b>Check your download first</b> (recommended)</summary>
+
+In Terminal, in the folder you saved it to, run the line for your file. The result must be the same as the checksum in [the newest release](https://github.com/locelapps/page-mac-release/releases/latest).
 
 ```sh
 shasum -a 256 locel-page_apple-silicon.dmg
 shasum -a 256 locel-page_intel.dmg
 ```
+</details>
 
-What changed in each version is in the [changelog](CHANGELOG.md). Page's source code isn't published here. This repository only holds release files.
+## About this place
+This page is only for official installers. Page's source code is not public. GitHub adds two "Source code" files to every release by itself. They hold only this front page, not the app, so you don't need them.
+
+**On Windows?** [Get Page for Windows](https://github.com/locelapps/page-win-releases).
 
 Help and bug reports: [locel.in/support](https://locel.in/support/) or support@locel.in.
 
